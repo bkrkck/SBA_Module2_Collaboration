@@ -3,6 +3,6 @@ with open('tasks.txt', 'r') as f:
     numbers = f.readlines()
 total = sum(float(n.strip()) for n in numbers)
 with open('report.txt', 'w') as f:
-    f.write(f"Sonuc: {total * 1.1}")
+    f.write(f"Sonuc: {total * 1.15}")
 print("Rapor başarıyla oluşturuldu.")
 
