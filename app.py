@@ -1,3 +1,4 @@
+# SBA Project - Module 1
 with open('tasks.txt', 'r') as f:
     numbers = f.readlines()
 total = sum(float(n.strip()) for n in numbers)
