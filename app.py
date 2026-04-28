@@ -4,4 +4,4 @@ with open('tasks.txt', 'r') as f:
 total = sum(float(n.strip()) for n in numbers)
 with open('report.txt', 'w') as f:
     f.write(f"Sonuc: {total * 1.1}")
-print("Hesaplama tamamlandı.")
+print("Rapor başarıyla oluşturuldu.")
